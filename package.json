@@ -10,16 +10,17 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@workspace/api-zod": "file:../api-zod",
-    "@workspace/db": "file:../db",
     "cookie-parser": "^1.4.7",
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
     "drizzle-orm": "^0.45.2",
+    "esbuild": "0.25.8",
+    "esbuild-plugin-pino": "^2.3.3",
     "express": "^5.2.1",
     "mongoose": "^9.7.0",
     "pino": "^9.14.0",
-    "pino-http": "^10.5.0"
+    "pino-http": "^10.5.0",
+    "zod": "^3.25.76"
   },
   "devDependencies": {
     "@types/cookie-parser": "^1.4.10",
@@ -27,8 +28,6 @@
     "@types/express": "^5.0.6",
     "@types/node": "^25.3.3",
     "cross-env": "^7.0.3",
-    "esbuild": "0.25.8",
-    "esbuild-plugin-pino": "^2.3.3",
     "pino-pretty": "^13.1.3",
     "thread-stream": "3.1.0"
   }
